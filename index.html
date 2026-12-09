@@ -94,7 +94,8 @@
         class="mx-auto grid max-w-7xl grid-cols-1 items-center gap-12 px-6 py-16 md:grif-cols-2 lg:gap-20">
         <div>
             <span
-                class="mb-4 inline-block items-center gap-2 rounded-full bg-[var(--color-surface)] text-[var(--color-accent)] font-semibold text-sm px-4 py-2 mb-7">Cómo funciona
+                class="mb-4 inline-block items-center gap-2 rounded-full bg-[var(--color-surface)] text-[var(--color-accent)] font-semibold text-sm px-4 py-2 mb-7">Cómo
+                funciona
             </span>
             <h2 class="max-w-xl textl-3xl font-semibold leading-tight text-[var(--color-text)] sm:text-4xl">
                 Acompañamos a equipos en toda latinoamerica
@@ -106,19 +107,22 @@
                 <li class="flex-gap-4">
                     <div>
                         <h3 class="text-sm font-semibold text-[var(--color-text)]">Publicación</h3>
-                        <p class="mt-1 text-xs leading-5 text-[var(--color-muted)]">Planea, revisa y publica cada revisión con controles de calidad automáticos.</p>
+                        <p class="mt-1 text-xs leading-5 text-[var(--color-muted)]">Planea, revisa y publica cada
+                            revisión con controles de calidad automáticos.</p>
                     </div>
                 </li>
                 <li>
                     <div>
                         <h3 class="text-sm font-semibold text-[var(--color-text)]">Analítica</h3>
-                        <p class="mt-1 text-xs leading-5 text-[var(--color-muted)]">Mide el rendimiento de tu aplicación y recibe reportes fáciles de entender</p>
+                        <p class="mt-1 text-xs leading-5 text-[var(--color-muted)]">Mide el rendimiento de tu aplicación
+                            y recibe reportes fáciles de entender</p>
                     </div>
                 </li>
                 <li>
                     <div>
                         <h3 class="text-sm font-semibold text-[var(--color-text)]">Acompañamiento</h3>
-                        <p class="mt-1 text-xs leading-5 text-[var(--color-muted)]">Un auditor asignado resuelve tus duas y revisa contigo cada hallazgo</p>
+                        <p class="mt-1 text-xs leading-5 text-[var(--color-muted)]">Un auditor asignado resuelve tus
+                            duas y revisa contigo cada hallazgo</p>
                     </div>
                 </li>
             </ul>
@@ -144,8 +148,13 @@
         </ul>
         <h2>¿Cómo podemos ayudarte?</h2>
         <span>Suscríbete a nuestro boletín y recibe novedades sobre seguridad y buenas prácticas.</span>
-        <input type="email" placeholder="Tu correo electrónico">
-        <button>Suscribirme</button>
+        <div
+                    class="mx-auto mt-7 flex w-full max-w-xs items-center rounded-full border border-[var(--color-accent)] p-0.5">
+                    <input type="email" placeholder="example@gmail.com"
+                        class="min-w-0 rounded-full bg-[var(--color-bf)] px-4 py-2 text-xs font semibold text-[var(color-text)]">
+                    <button
+                        class="bg-[var(--color-accent)] border border-[var(--color-accent)] text-sm rounded-full px-4 py-2 font-semibold text-[var(--color-bg)]">Suscribirme</button>
+                </div>
     </section>
 
     <!--SEPARACIÓN DE SECCCION-->
@@ -162,12 +171,18 @@
         </ul>
     </section>
 
-    <footer>
-        <p>&copy; 2026 Valhala. Todos los derechos reservados.</p>
-        <a href="#about">Nosotros</a>
-        <a href="#services">Servicios</a>
-        <a href="#testimonials">Testimonios</a>
-        <a href="#home">Volver a arriba ↑</a>
+    <footer class="border-t border-[var(--color-muted)] bg-[var(--color-footer)]">
+        <div
+            class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-6 py-4 text-xs text-[var(--color-muted)] sm:flex-row">
+            <p>&copy; 2026 Valhala. Todos los derechos reservados.</p>
+
+            <nav class="flex gap-6">
+                <a href="#about" class="transition-colors hover:text-[var(--color-text)]">Nosotros</a>
+                <a href="#services" class="transition-colors hover:text-[var(--color-text)]">Servicios</a>
+                <a href="#testimonials" class="transition-colors hover:text-[var(--color-text)]">Testimonios</a>
+                <a href="#home" class="transition-colors hover:text-[var(--color-text)]">Volver a arriba ↑</a>
+            </nav>
+        </div>
     </footer>
 </body>
 
