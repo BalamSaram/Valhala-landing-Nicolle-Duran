@@ -40,3 +40,5 @@ Enlace al sitio publicado: https://balamsaram.github.io/Valhala-landing-Nicolle-
 ## Retos encontrados y cómo fueron resueltos
 
 ## Capturas en móvil(378px), escritorio (1440px) y del validador W3C.
+![texto alternativo](/assets/img/captura%20pequeña.png). ⁠
+![texto alternativo](/assets/img/captura%20g.png). ⁠
