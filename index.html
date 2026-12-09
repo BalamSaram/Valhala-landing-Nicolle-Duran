@@ -1,21 +1,37 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="css/index.css">
+    <meta name="theme-color" content="var(--color-bg)">
+    <!--define el color de tema para el navegador en dispositivos móviles que admitan este feature.-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/styles.css">
     <title>Valhala | Seguridad de Software</title>
 </head>
-<body>
+
+<body class="bg-[var(--color-bg)] text-[var(--color-text)]">
     <header id="home">
-        <nav>
-            <a href="#home">Inicio</a>
-            <a href="#about">Nosotros</a>
-            <a href="#services">Servicios</a>
-            <a href="#faqs">Preguntas</a>
-            <a href="#testimonials">Testimonios</a>
-            <a href="">Precios</a>
-        </nav>
+        <div
+            class="mx-auto 
+            flex min-h-[76px] max-w-7xl items-center justify-between 
+            gap-6 px-5 
+            sm:px-8 lg:px-12">
+            <a href="#home" class="w-auto text-2xl font-semibold hover:text-[var(--color-accent)]">Valhala</a>
+
+            <nav class="hidden items-center gap-5 md:flex text-md">
+                <a class="text-sm font-medium transition-colors hover:text-[var(--color-accent)]" href="#home">Inicio</a>
+                <a class="text-sm font-medium transition-colors hover:text-[var(--color-accent)]" href="#about">Nosotros</a>
+                <a class="text-sm font-medium transition-colors hover:text-[var(--color-accent)]" href="#services">Servicios</a>
+                <a class="text-sm font-medium transition-colors hover:text-[var(--color-accent)]" href="#faqs">Preguntas</a>
+                <a class="text-sm font-medium transition-colors hover:text-[var(--color-accent)]" href="#testimonials">Testimonios</a>
+                <a class="text-sm font-medium transition-colors hover:text-[var(--color-accent)]" href="#pricing">Precios</a>
+            </nav>
+        </div>
     </header>
 
     <!--SEPARACIÓN DE SECCCION-->
@@ -24,7 +40,8 @@
             <h1>
                 Soluciones para hacer crecer <span>tu negocio en línea</span>
             </h1>
-            <p>Auditamos tu código, detectamos riesgos antes de que lleguen a producción y te ayudamos a lanzar software confiable.</p>
+            <p>Auditamos tu código, detectamos riesgos antes de que lleguen a producción y te ayudamos a lanzar software
+                confiable.</p>
             <input type="email" placeholder="Tu correo electrónico"> <button>Suscribirme</button>
         </section>
     </main>
@@ -32,7 +49,8 @@
     <!--SEPARACIÓN DE SECCCION-->
     <section id="about"> <!--Etiqueta Nosotros-->
         <h2>El mejor lugar para auditar tu software</h2>
-        <p>Combinamos revisiones humanas y herramientas automáticas para encontrar errores, vulnerabilidades y deuda técnica. Te entregamos un reporte claro, con prioridades y pasos concretos a corregir.</p>
+        <p>Combinamos revisiones humanas y herramientas automáticas para encontrar errores, vulnerabilidades y deuda
+            técnica. Te entregamos un reporte claro, con prioridades y pasos concretos a corregir.</p>
         <a href="#services">Conoce más</a>
     </section>
 
@@ -41,9 +59,12 @@
         <h3>Acompañamos a equipos en toda latinoamerica</h3>
         <p>Startups, agencias y áreas de TI confían en nosotros para mantener su software sano mientras crecen.</p>
         <ul>
-            <li><strong>Publicación: </strong>Planea, revisa y publica cada versión con controles de calidad automáticos.</li>
-            <li><strong>Análitica: </strong>Mide el rendimiento de tu aplicación y recibe reportes fáciles de entender.</li>
-            <li><strong>Acompañamiento: </strong>Un auditor asignado resuelve tus dudas y revisa contigo cada hallazgo.</li>
+            <li><strong>Publicación: </strong>Planea, revisa y publica cada versión con controles de calidad
+                automáticos.</li>
+            <li><strong>Análitica: </strong>Mide el rendimiento de tu aplicación y recibe reportes fáciles de entender.
+            </li>
+            <li><strong>Acompañamiento: </strong>Un auditor asignado resuelve tus dudas y revisa contigo cada hallazgo.
+            </li>
         </ul>
     </section>
 
@@ -75,9 +96,12 @@
         <h2>Lo que dicen nuestros clientes</h2>
         <!--ESTO DEBE SER UN CARRUSEL O ALGO ASÍ IDK-->
         <ul>
-            <li><span><strong>Amelia Ortiz</strong> Generente general</span> Encontraron en una semana problemas que llevábamos meses sin ver. El reporte fue clarísimo.</li>
-            <li><span><strong>Jacobo Restrepo</strong>, CTO</span>Su revisión nos ayudó a lanzar la nueva version sin incidentes. Ahora auditamos cada trimestre.</li>
-            <li><span><strong>Maquinaria Quintero</strong>, Líder de producto</span>Por fin un reporte técnico que todo el equiop entiende. Las prioridades quedaron claras desde el día uno.</li>
+            <li><span><strong>Amelia Ortiz</strong> Generente general</span> Encontraron en una semana problemas que
+                llevábamos meses sin ver. El reporte fue clarísimo.</li>
+            <li><span><strong>Jacobo Restrepo</strong>, CTO</span>Su revisión nos ayudó a lanzar la nueva version sin
+                incidentes. Ahora auditamos cada trimestre.</li>
+            <li><span><strong>Maquinaria Quintero</strong>, Líder de producto</span>Por fin un reporte técnico que todo
+                el equiop entiende. Las prioridades quedaron claras desde el día uno.</li>
         </ul>
     </section>
 
@@ -89,4 +113,5 @@
         <a href="#home">Volver a arriba ↑</a>
     </footer>
 </body>
+
 </html>
