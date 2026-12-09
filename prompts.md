@@ -10,3 +10,10 @@ Se le dio contexto del archivo index en el que estaba trabajando y la referencia
 
 ### Respuesta de la IA
 La IA respondió que el index ya carga el archivo styles, por lo que es más ordenado generar el estilo desde allí. Sugiere atributos como ´repeating-lineal-gradient´, ´radial-gradient´ y ´linear-gradient´. Dentro de los cuales establece ciertos valores rgba para los colores del gradiente, estos no se conservan ya que se busca usar únicamente los colores establecidos dentro del :root del css
+
+## Segundo prompt
+
+###
+
+### Prompt exacto
+por qué el atributo mb-7 no funciona? (línea 70) cómo puedo hacer para que funcionen los márgenes (en este caso, bottom), así como también top y en el eje x?
