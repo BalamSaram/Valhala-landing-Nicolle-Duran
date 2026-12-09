@@ -20,4 +20,4 @@ Conseguir información sobre la aplicación incorrecta de un parámetro de espac
 por qué el atributo mb-7 no funciona? (línea 70) cómo puedo hacer para que funcionen los márgenes (en este caso, bottom), así como también top y en el eje x?
 
 ### Respuesta de la IA
-La IA explicó que no se aplicaba porque la etiqueta semántica a la que le estaba aplicando el parámetro era una lineal, por lo que había que establecerlo como bloque para que aplicara correctamente esos atributos
+La IA explicó que no se aplicaba porque la etiqueta semántica a la que le estaba aplicando el parámetro era una lineal, por lo que había que establecerlo como bloque para que aplicara correctamente esos atributos.
