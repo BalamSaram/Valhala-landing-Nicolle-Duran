@@ -15,43 +15,73 @@
 </head>
 
 <body class="bg-[var(--color-bg)] text-[var(--color-text)]">
-    <header id="home">
-        <div
-            class="mx-auto 
+    <div class="hero-background">
+        <header id="home">
+            <div class="mx-auto 
             flex min-h-[76px] max-w-7xl items-center justify-between 
             gap-6 px-5 
             sm:px-8 lg:px-12">
-            <a href="#home" class="w-auto text-2xl font-semibold hover:text-[var(--color-accent)]">Valhala</a>
+                <a href="#home" class="w-auto text-2xl font-semibold hover:text-[var(--color-accent)]">Valhala</a>
 
-            <nav class="hidden items-center gap-5 md:flex text-md">
-                <a class="text-sm font-medium transition-colors hover:text-[var(--color-accent)]" href="#home">Inicio</a>
-                <a class="text-sm font-medium transition-colors hover:text-[var(--color-accent)]" href="#about">Nosotros</a>
-                <a class="text-sm font-medium transition-colors hover:text-[var(--color-accent)]" href="#services">Servicios</a>
-                <a class="text-sm font-medium transition-colors hover:text-[var(--color-accent)]" href="#faqs">Preguntas</a>
-                <a class="text-sm font-medium transition-colors hover:text-[var(--color-accent)]" href="#testimonials">Testimonios</a>
-                <a class="text-sm font-medium transition-colors hover:text-[var(--color-accent)]" href="#pricing">Precios</a>
-            </nav>
+                <nav class="hidden items-center gap-5 md:flex text-md">
+                    <a class="text-sm font-medium transition-colors hover:text-[var(--color-accent)]"
+                        href="#home">Inicio</a>
+                    <a class="text-sm font-medium transition-colors hover:text-[var(--color-accent)]"
+                        href="#about">Nosotros</a>
+                    <a class="text-sm font-medium transition-colors hover:text-[var(--color-accent)]"
+                        href="#services">Servicios</a>
+                    <a class="text-sm font-medium transition-colors hover:text-[var(--color-accent)]"
+                        href="#faqs">Preguntas</a>
+                    <a class="text-sm font-medium transition-colors hover:text-[var(--color-accent)]"
+                        href="#testimonials">Testimonios</a>
+                    <a class="text-sm font-medium transition-colors hover:text-[var(--color-accent)]"
+                        href="#pricing">Precios</a>
+                </nav>
+            </div>
+        </header>
+
+        <main>
+            <section class="px-10 pb-16 pt-10 text-center
+        sm:px-8 sm:pb-20">
+                <h1 class="mt-14 text-8xl font-extrabold leading-tight text-[var(--color-accent)] sm:text:6xl">
+                    Soluciones para hacer crecer <span class="text-[var(--color-text)]">tu negocio en línea</span>
+                </h1>
+                <p class="mx-auto mt-7 max-w-2xl text-sm leading-relaxed text-[var(--color-muted)]">Auditamos tu código,
+                    detectamos riesgos antes de que lleguen a producción y te ayudamos a lanzar software
+                    confiable.</p>
+
+                <div
+                    class="mx-auto mt-7 flex w-full max-w-xs items-center rounded-full border border-[var(--color-accent)] p-0.5">
+                    <input type="email" placeholder="example@gmail.com"
+                        class="min-w-0 rounded-full bg-[var(--color-bf)] px-4 py-2 text-xs font semibold text-[var(color-text)]">
+                    <button
+                        class="bg-[var(--color-accent)] border border-[var(--color-accent)] text-sm rounded-full px-4 py-2 font-semibold text-[var(--color-bg)]">Suscribirme</button>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!--SEPARACIÓN DE SECCCION Nosotros-->
+    <section id="about" class="px-20 pb-20">
+        <div class="mt-12 grid grid-cols-1 items-center gap-8 md:grid-cols-2 lg:gap-16">
+            <img class="aspect-[4/4] w-full rounded-2xl object-cover" src="./assets/img/s1.jpg" alt="persona trabajando en software">
+            <div class="divide-y divide-[var(--paypal-gray-border)]">
+                <article class="py-6">
+                    <span class="inline-block rounded-full bg-[var(--color-surface)] text-[var(--color-accent)] font-semibold text-sm px-4 py-2 mb-7">Nosotros</span>
+                    <h3 class="text-2xl font-extrabold text-[var(--color-text)]">
+                        El mejor lugar para auditar tu software
+                    </h3>
+                </article>
+
+                <article class="py-6">
+                    <p class="mt-4 text-lg leading-relaxed text-[var(--color-muted)]">
+                        Combinamos revisiones humanas y herramientas automáticas para encontrar errores, vulnerabilidades y deuda técnica. Te entregamos un reporte claro, con prioridades y pasos concretos a corregir.
+                    </p>
+                </article>
+
+                <a href="#services" class="rounded-full bg-[var(--color-accent)] text-[var(--color-on-accent)] px-5 py-2 mb-7">Conoce más →</a>
+            </div>
         </div>
-    </header>
-
-    <!--SEPARACIÓN DE SECCCION-->
-    <main>
-        <section>
-            <h1>
-                Soluciones para hacer crecer <span>tu negocio en línea</span>
-            </h1>
-            <p>Auditamos tu código, detectamos riesgos antes de que lleguen a producción y te ayudamos a lanzar software
-                confiable.</p>
-            <input type="email" placeholder="Tu correo electrónico"> <button>Suscribirme</button>
-        </section>
-    </main>
-
-    <!--SEPARACIÓN DE SECCCION-->
-    <section id="about"> <!--Etiqueta Nosotros-->
-        <h2>El mejor lugar para auditar tu software</h2>
-        <p>Combinamos revisiones humanas y herramientas automáticas para encontrar errores, vulnerabilidades y deuda
-            técnica. Te entregamos un reporte claro, con prioridades y pasos concretos a corregir.</p>
-        <a href="#services">Conoce más</a>
     </section>
 
     <!--SEPARACIÓN DE SECCCION-->

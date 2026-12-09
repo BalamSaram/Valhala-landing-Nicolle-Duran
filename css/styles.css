@@ -30,22 +30,42 @@ Se debe poder explicar ¿pq se usó ciertas etiquetas en vez del <div>? ¿cómo 
 
 body {
     font-family: var(--font-family);
-    min-height: 80vh;
-    background: 
-        repeating-linear-gradient(
-            155deg,
-            transparent 0, 38px,
+}
+
+.hero-background {
+    font-family: var(--font-family);
+    min-height: 100vh;
+    background:
+        linear-gradient(to bottom,
+            transparent 55%,
+            var(--color-bg) 82%,
+            var(--color-bg) 100%),
+        repeating-linear-gradient(155deg,
+            transparent 0 38px,
             color-mix(in srgb, var(--color-accent) 12%, transparent) 39px,
-            transparent 40px
-        ),
-        radial-gradient(
-            ellipse at 18% 48%,
+            transparent 40px),
+        radial-gradient(ellipse at 18% 48%,
             color-mix(in srgb, var(--color-accent) 18%, transparent) 0%,
-            transparent 70%
-        ),
-        linear-gradient(
-            110deg,
+            transparent 70%),
+        linear-gradient(110deg,
             var(--color-surface) 0%,
-            var(--color-bg) 65%
-        );
+            var(--color-bg) 65%);
+}
+
+h1 {
+    font-family: var(--font-inter-bold);
+}
+
+h2 {
+    font-family: var(--font-inter-semibold);
+}
+
+h3,
+h4,
+h5 {
+    font-family: var(--font-inter-medium);
+}
+
+p {
+    font-family: var(--font-inter-regular)
 }
